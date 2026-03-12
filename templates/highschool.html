@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block header %}
+{% endblock %}
+
+{% block content %}
+<div class="max-w-3xl mx-auto mt-10 bg-white shadow-lg rounded-xl p-8">
+
+    <h1 class="text-2xl font-bold mb-6">Create High School Post</h1>
+
+    <form class="space-y-6">
+
+        <div>
+            <label class="block text-sm font-medium mb-1">Post Title</label>
+            <input type="text"
+                   placeholder="Enter post title"
+                   class="w-full border rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500 outline-none">
+        </div>
+
+        <div>
+            <label class="block text-sm font-medium mb-1">Category</label>
+            <select class="w-full border rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500 outline-none">
+                <option>Announcement</option>
+                <option>Event</option>
+                <option>Academic</option>
+                <option>Sports</option>
+            </select>
+        </div>
+
+        <div>
+            <label class="block text-sm font-medium mb-1">Post Content</label>
+            <textarea rows="6"
+                      placeholder="Write your post here..."
+                      class="w-full border rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500 outline-none"></textarea>
+        </div>
+
+        <div>
+            <label class="block text-sm font-medium mb-1">Upload Image</label>
+            <input type="file"
+                   class="w-full border rounded-lg px-3 py-2 bg-gray-50">
+        </div>
+
+        <div class="flex gap-4">
+            <button type="button"
+                    class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700">
+                Publish Post
+            </button>
+
+            <button type="reset"
+                    class="bg-gray-300 px-6 py-2 rounded-lg hover:bg-gray-400">
+                Clear
+            </button>
+        </div>
+
+    </form>
+</div>
+{% endblock %}
